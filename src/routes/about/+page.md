@@ -11,4 +11,4 @@
 
 # About
 
-This is an about page! It shows how you can create arbitary pages. Simply place a folder in the routes directory and place a `+page.md` file there. Now you can simply use markdown to create a new page.
+This is an about page! It shows how you can create arbitary pages. Simply place a folder in the routes directory and place a `+page.md` file there. Now you can simply use markdown to create a new page. And this is an addition to check git updates!
